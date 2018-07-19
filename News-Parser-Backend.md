@@ -9,6 +9,8 @@ GET
 Returns: `[String, String...]
 
 Description = Returns a list of strings of reputable sources.
+
+EXAMPLE: https://fbu-api.herokuapp.com/sources
 ***
 POST
 `/getArticle`
