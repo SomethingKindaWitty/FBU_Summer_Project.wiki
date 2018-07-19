@@ -12,12 +12,18 @@ Description = Returns a list of strings of reputable sources.
 ***
 POST
 `/getArticle`
+
 Params: `"url":(the url for the article)`
 
 Returns:
-`{"text": String,
-"keywords": List<String>,
-"category": String
-}
+
+`{"text": String,`
+
+
+`"keywords": List<String>,`
+
+
+`"category": String`
+`}`
 
 Description = Returns the body of the article, the keywords, and the category.
