@@ -7,3 +7,7 @@ We use two main resources for our news-parsing:
 
 * [News API](https://newsapi.org/)
 * [News Metadata Extractor](https://github.com/codelucas/newspaper)
+
+HERE IS A DUCK SOUND:
+
+https://www.youtube.com/watch?v=Fw3RB7xnb80
