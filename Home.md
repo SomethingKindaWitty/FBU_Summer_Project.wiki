@@ -10,4 +10,8 @@ We use two main resources for our news-parsing:
 
 HERE IS A DUCK SOUND:
 
-https://www.youtube.com/watch?v=Fw3RB7xnb80
+[Quack](https://www.youtube.com/watch?v=Fw3RB7xnb80)
+
+HERE IS THE "BORROWED" DUCK IMAGE
+
+[Duckie](https://www.designwithchon.com/yellow-duck-pr/)
