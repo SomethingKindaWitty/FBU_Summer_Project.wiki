@@ -15,3 +15,6 @@ HERE IS A DUCK SOUND:
 HERE IS THE "BORROWED" DUCK IMAGE
 
 [Duckie](https://www.designwithchon.com/yellow-duck-pr/)
+
+Icon source:
+[Icons](https://www.iconfinder.com/iconsets/48-bubbles)
